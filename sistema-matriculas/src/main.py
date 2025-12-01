@@ -5,9 +5,7 @@ def limpiar_pantalla():
     os.system('cls' if os.name == 'nt' else 'clear')
 
 def mostrar_banner():
-    print("╔══════════════════════════════════════════════════════════╗")
-    print("║       SISTEMA DE DETECCIÓN DE MATRÍCULAS VEHICULARES     ║")
-    print("╚══════════════════════════════════════════════════════════╝")
+    print("   SISTEMA DE DETECCIÓN DE MATRÍCULAS VEHICULARES  ")
 
 def mostrar_menu():
     print("\nMENÚ PRINCIPAL:")

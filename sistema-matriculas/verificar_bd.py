@@ -67,7 +67,6 @@ def verificar_base_datos():
             for det in detecciones:
                 print(f"\nID: {det.id}")
                 print(f"  Matrícula: {det.matricula_detectada}")
-                print(f"  Confianza: {det.confianza:.2f}")
                 print(f"  Fecha: {det.timestamp}")
                 print(f"  Ubicación: {det.ubicacion or 'No especificada'}")
                 print(f"  Estado: {det.procesado}")

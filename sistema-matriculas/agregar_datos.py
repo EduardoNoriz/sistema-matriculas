@@ -148,7 +148,7 @@ def menu_principal():
         print("GESTOR DE BASE DE DATOS - MATRICULAS VEHICULARES")
         print("="*50)
         print("1. Agregar nuevo propietario y vehículo")
-        print("2. Agregar matrícula VKU-491-D (ejemplo)")
+        print("2. Agregar matrícula")
         print("3. Ver todos los propietarios")
         print("4. Ver todos los vehículos")
         print("5. Buscar por matrícula")
